@@ -10,4 +10,4 @@ Storing of boards states is not so efficient as it can be in classical chess mai
 
 For Alice's chess present a little change to rules. It called Cheshire's chess and it create rule according to them cell is disappear after making move from it. The rule itself is small but it a little tedious to implement. So maybe it will be done later.
 
-[Back to root](https://github.com/Koliostro/AliceChess/wiki/Home-page)
+[Back to root](https://github.com/Koliostro/AliceChess/wiki)
